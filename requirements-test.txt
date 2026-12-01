@@ -1,4 +1,4 @@
-prek==0.5.11
+prek==0.5.12
 pytest==9.2.0
 pytest-cov==7.1.0
 pytest-error-for-skips==2.0.2
