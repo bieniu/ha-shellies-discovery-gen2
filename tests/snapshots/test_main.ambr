@@ -13075,17 +13075,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power',
     'en': 'true',
@@ -13122,17 +13133,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power_factor',
     'en': 'false',
@@ -13168,17 +13190,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'energy',
     'en': 'false',
@@ -13215,17 +13248,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'voltage',
     'en': 'false',
@@ -13262,17 +13306,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'false',
@@ -13307,17 +13362,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'true',
@@ -13352,17 +13418,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'false',
@@ -13398,17 +13475,28 @@
     ]),
     'cmd_t': '~rpc',
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Switch 1 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 1 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'name': 'Switch 1 name',
     'o': dict({
@@ -13457,17 +13545,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Switch 1 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 1 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'current',
     'en': 'false',
@@ -13504,17 +13603,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Switch 1 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 1 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'energy',
     'en': 'true',
@@ -13551,17 +13661,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Switch 1 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 1 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'frequency',
     'en': 'false',
@@ -13597,17 +13718,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Switch 1 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 1 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power',
     'en': 'true',
@@ -13644,17 +13776,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Switch 1 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 1 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power_factor',
     'en': 'false',
@@ -13690,17 +13833,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Switch 1 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 1 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'energy',
     'en': 'false',
@@ -13737,17 +13891,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Switch 1 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 1 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'voltage',
     'en': 'false',
@@ -13784,17 +13949,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Switch 1 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 1 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'false',
@@ -13829,17 +14005,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Switch 1 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 1 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'true',
@@ -13874,17 +14061,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Switch 1 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 1 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'false',
@@ -13938,17 +14136,28 @@
     'cmd_on_tpl': '{"id":1,"src":"home-assistant","method":"Switch.Set","params":{"id":2,"on":true}}',
     'cmd_t': '~rpc',
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'name': 'Relay 2',
     'o': dict({
@@ -13981,17 +14190,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'current',
     'en': 'false',
@@ -14028,17 +14248,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'energy',
     'en': 'true',
@@ -14075,17 +14306,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'frequency',
     'en': 'false',
@@ -14121,17 +14363,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power',
     'en': 'true',
@@ -14168,17 +14421,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power_factor',
     'en': 'false',
@@ -14214,17 +14478,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'energy',
     'en': 'false',
@@ -14261,17 +14536,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'voltage',
     'en': 'false',
@@ -14309,17 +14595,28 @@
     ]),
     'cmd_t': '~rpc',
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'name': 'Relay 0',
     'o': dict({
@@ -14355,17 +14652,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'false',
@@ -14400,17 +14708,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'true',
@@ -14445,17 +14764,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'false',
@@ -14491,17 +14821,28 @@
     ]),
     'cmd_t': '~rpc',
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Switch 3 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 3 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'name': 'Switch 3 name',
     'o': dict({
@@ -14537,17 +14878,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Switch 3 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 3 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'current',
     'en': 'false',
@@ -14584,17 +14936,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Switch 3 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 3 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'energy',
     'en': 'true',
@@ -14631,17 +14994,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Switch 3 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 3 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'frequency',
     'en': 'false',
@@ -14677,17 +15051,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Switch 3 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 3 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power',
     'en': 'true',
@@ -14724,17 +15109,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Switch 3 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 3 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power_factor',
     'en': 'false',
@@ -14770,17 +15166,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Switch 3 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 3 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'energy',
     'en': 'false',
@@ -14817,17 +15224,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Switch 3 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 3 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'voltage',
     'en': 'false',
@@ -14864,17 +15282,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Switch 3 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 3 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'false',
@@ -14909,17 +15338,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Switch 3 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 3 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'true',
@@ -14954,17 +15394,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Switch 3 name',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Switch 3 name',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'false',
@@ -15415,17 +15866,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'current',
     'en': 'false',
@@ -15462,17 +15924,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'energy',
     'en': 'true',
@@ -15509,17 +15982,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypstripg4-aabbccddeeff.local/',
       'hw': 'gen4',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Power Strip Gen4',
       'mdl_id': 'S4PL-00416EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-114929/gc6a6e5c',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'frequency',
     'en': 'false',
@@ -15629,17 +16113,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-a',
+        ]),
+        'name': 'Phase A',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-a',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase A',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'voltage',
     'en': 'false',
@@ -15676,17 +16171,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-a',
+        ]),
+        'name': 'Phase A',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-a',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase A',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'frequency',
     'en': 'false',
@@ -15722,17 +16228,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-b',
+        ]),
+        'name': 'Phase B',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-b',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase B',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power',
     'en': 'true',
@@ -15769,17 +16286,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-b',
+        ]),
+        'name': 'Phase B',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-b',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase B',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'apparent_power',
     'en': 'true',
@@ -15816,17 +16344,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-b',
+        ]),
+        'name': 'Phase B',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-b',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase B',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'current',
     'en': 'false',
@@ -15863,17 +16402,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-b',
+        ]),
+        'name': 'Phase B',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-b',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase B',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power_factor',
     'en': 'false',
@@ -15908,17 +16458,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-b',
+        ]),
+        'name': 'Phase B',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-b',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase B',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'energy',
     'en': 'true',
@@ -15955,17 +16516,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-b',
+        ]),
+        'name': 'Phase B',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-b',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase B',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'energy',
     'en': 'true',
@@ -16002,17 +16574,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-b',
+        ]),
+        'name': 'Phase B',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-b',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase B',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'voltage',
     'en': 'false',
@@ -16049,17 +16632,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-b',
+        ]),
+        'name': 'Phase B',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-b',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase B',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'frequency',
     'en': 'false',
@@ -16108,17 +16702,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-c',
+        ]),
+        'name': 'Phase C',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-c',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase C',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power',
     'en': 'true',
@@ -16155,17 +16760,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-c',
+        ]),
+        'name': 'Phase C',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-c',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase C',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'apparent_power',
     'en': 'true',
@@ -16202,17 +16818,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-c',
+        ]),
+        'name': 'Phase C',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-c',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase C',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'current',
     'en': 'false',
@@ -16249,17 +16876,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-c',
+        ]),
+        'name': 'Phase C',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-c',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase C',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power_factor',
     'en': 'false',
@@ -16294,17 +16932,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-c',
+        ]),
+        'name': 'Phase C',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-c',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase C',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'energy',
     'en': 'true',
@@ -16341,17 +16990,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-c',
+        ]),
+        'name': 'Phase C',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-c',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase C',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'energy',
     'en': 'true',
@@ -16388,17 +17048,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-c',
+        ]),
+        'name': 'Phase C',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-c',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase C',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'voltage',
     'en': 'false',
@@ -16435,17 +17106,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-c',
+        ]),
+        'name': 'Phase C',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-c',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase C',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'frequency',
     'en': 'false',
@@ -17122,17 +17804,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-a',
+        ]),
+        'name': 'Phase A',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-a',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase A',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power',
     'en': 'true',
@@ -17375,17 +18068,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-a',
+        ]),
+        'name': 'Phase A',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-a',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase A',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'apparent_power',
     'en': 'true',
@@ -17422,17 +18126,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-a',
+        ]),
+        'name': 'Phase A',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-a',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase A',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'current',
     'en': 'false',
@@ -17469,17 +18184,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-a',
+        ]),
+        'name': 'Phase A',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-a',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase A',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power_factor',
     'en': 'false',
@@ -17514,17 +18240,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-a',
+        ]),
+        'name': 'Phase A',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-a',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase A',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'energy',
     'en': 'true',
@@ -17561,17 +18298,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0-a',
+        ]),
+        'name': 'Phase A',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro3em-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0-a',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 3EM',
       'mdl_id': 'SPEM-003CEBEU',
       'mf': 'Shelly',
-      'name': 'Phase A',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'energy',
     'en': 'true',
@@ -19543,17 +20291,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power',
     'en': 'true',
@@ -19590,17 +20349,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power_factor',
     'en': 'false',
@@ -19636,17 +20406,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'temperature',
     'en': 'false',
@@ -19684,17 +20465,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'voltage',
     'en': 'false',
@@ -19731,17 +20523,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'false',
@@ -19776,17 +20579,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'true',
@@ -19821,17 +20635,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'false',
@@ -19867,17 +20692,28 @@
     ]),
     'cmd_t': '~rpc',
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Relay 1',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 1',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'name': 'Relay 1',
     'o': dict({
@@ -19926,17 +20762,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Relay 1',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 1',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'current',
     'en': 'false',
@@ -19973,17 +20820,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Relay 1',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 1',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'energy',
     'en': 'true',
@@ -20020,17 +20878,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Relay 1',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 1',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'frequency',
     'en': 'false',
@@ -20066,17 +20935,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Relay 1',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 1',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power',
     'en': 'true',
@@ -20113,17 +20993,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Relay 1',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 1',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power_factor',
     'en': 'false',
@@ -20159,17 +21050,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Relay 1',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 1',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'temperature',
     'en': 'false',
@@ -20207,17 +21109,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Relay 1',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 1',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'voltage',
     'en': 'false',
@@ -20254,17 +21167,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Relay 1',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 1',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'false',
@@ -20299,17 +21223,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Relay 1',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 1',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'true',
@@ -20344,17 +21279,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Relay 1',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 1',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'false',
@@ -20406,17 +21352,28 @@
     ]),
     'cmd_t': '~rpc',
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'name': 'Relay 2',
     'o': dict({
@@ -20452,17 +21409,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'current',
     'en': 'false',
@@ -20499,17 +21467,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'energy',
     'en': 'true',
@@ -20546,17 +21525,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'frequency',
     'en': 'false',
@@ -20592,17 +21582,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power',
     'en': 'true',
@@ -20639,17 +21640,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power_factor',
     'en': 'false',
@@ -20685,17 +21697,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'temperature',
     'en': 'false',
@@ -20733,17 +21756,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'voltage',
     'en': 'false',
@@ -20781,17 +21815,28 @@
     ]),
     'cmd_t': '~rpc',
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'name': 'Relay 0',
     'o': dict({
@@ -20827,17 +21872,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'false',
@@ -20872,17 +21928,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'true',
@@ -20917,17 +21984,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-2',
+        ]),
+        'name': 'Relay 2',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-2',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 2',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'false',
@@ -20963,17 +22041,28 @@
     ]),
     'cmd_t': '~rpc',
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Relay 3',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 3',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'name': 'Relay 3',
     'o': dict({
@@ -21009,17 +22098,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Relay 3',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 3',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'current',
     'en': 'false',
@@ -21056,17 +22156,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Relay 3',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 3',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'energy',
     'en': 'true',
@@ -21103,17 +22214,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Relay 3',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 3',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'frequency',
     'en': 'false',
@@ -21149,17 +22271,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Relay 3',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 3',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power',
     'en': 'true',
@@ -21196,17 +22329,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Relay 3',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 3',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'power_factor',
     'en': 'false',
@@ -21242,17 +22386,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Relay 3',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 3',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'temperature',
     'en': 'false',
@@ -21290,17 +22445,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Relay 3',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 3',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'voltage',
     'en': 'false',
@@ -21337,17 +22503,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Relay 3',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 3',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'false',
@@ -21382,17 +22559,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Relay 3',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 3',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'true',
@@ -21427,17 +22615,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-3',
+        ]),
+        'name': 'Relay 3',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-3',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 3',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'problem',
     'en': 'false',
@@ -21472,17 +22671,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'My Input 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'My Input 0',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'en': 'false',
     'name': 'My Input 0',
@@ -21515,17 +22725,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'current',
     'en': 'false',
@@ -21562,17 +22783,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-1',
+        ]),
+        'name': 'Input 1',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-1',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Input 1',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'en': 'false',
     'name': 'Input 1',
@@ -21853,17 +23085,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'energy',
     'en': 'true',
@@ -22366,17 +23609,28 @@
       }),
     ]),
     'dev': dict({
+      'cdev': dict({
+        'ids': list([
+          'aa:bb:cc:dd:ee:ff-0',
+        ]),
+        'name': 'Relay 0',
+      }),
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
       'cu': 'http://shellypro4pm-aabbccddeeff.local/',
       'hw': 'gen2',
       'ids': list([
-        'aa:bb:cc:dd:ee:ff-0',
+        'aa:bb:cc:dd:ee:ff',
       ]),
       'mdl': 'Shelly Pro 4PM',
       'mdl_id': 'SPSW-x04PE16EU',
       'mf': 'Shelly',
-      'name': 'Relay 0',
+      'name': 'Test Name',
       'sw': '20250804-110717/1.6.1-g8dbd358',
-      'via_device': 'aa:bb:cc:dd:ee:ff',
     }),
     'dev_cla': 'frequency',
     'en': 'false',

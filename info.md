@@ -7,6 +7,8 @@ This script adds MQTT discovery support for Shelly Gen2, Gen3 and Gen4 devices i
 
 ## Prerequisites
 
+Home Assistant 2026.11.0 or later is required.
+
 This script needs Home Assistant `python_script` component so, if you never used it, I strongly suggest you to follow the [official instruction](https://www.home-assistant.io/integrations/python_script#writing-your-first-script) and check that `python_script` is properly configured and it's working.
 
 For the device to work with the script, it must have MQTT configured and options **Enable "MQTT Control"**, **RPC status notifications over MQTT** and **Generic status update over MQTT** enabled.
@@ -23,6 +25,14 @@ You need to manually add the `shellies_announce_gen2`, `shellies_discovery_gen2`
 
 > [!IMPORTANT]
 > You cannot manually run the **Shellies Discovery** automation. You can only manually run the **Shellies Announce** automation to begin the device configuration process.
+
+## Upgrading existing channel devices
+
+Home Assistant now groups supported relay channels and meter phases as MQTT child devices. Each child inherits the physical Shelly device's area until you assign it another area.
+
+After updating the script, run **Shellies Announce** while the affected devices are online. Wait for discovery to republish all entities for each affected channel. Home Assistant reuses the existing channel identifier and keeps its device registry ID, so automations targeting that device keep working.
+
+If Home Assistant reports that an identifier is registered as both a device and a child device, check that every item using that identifier has updated discovery. Then open **Settings → Devices & services → MQTT** and reload the MQTT integration. A full Home Assistant restart is unnecessary. See the [MQTT child device migration guidance](https://www.home-assistant.io/integrations/mqtt/#child-devices).
 
 ## Supported devices
 
