@@ -2432,7 +2432,7 @@
     'qos': 0,
     'stat_t': '~events/rpc',
     'uniq_id': 'shelly1g4-aabbccddeeff-0',
-    'val_tpl': '{%if value_json.params.events.0.id==0%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
+    'val_tpl': '{%if value_json.params.events.0.component=="input:0"%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
     '~': 'shelly1g4-aabbccddeeff/',
   })
 # ---
@@ -4138,7 +4138,7 @@
     'qos': 0,
     'stat_t': '~events/rpc',
     'uniq_id': 'shellydimmerg4-aabbccddeeff-0',
-    'val_tpl': '{%if value_json.params.events.0.id==0%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
+    'val_tpl': '{%if value_json.params.events.0.component=="input:0"%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
     '~': 'shellydimmerg4-aabbccddeeff/',
   })
 # ---
@@ -4386,7 +4386,7 @@
     'qos': 0,
     'stat_t': '~events/rpc',
     'uniq_id': 'shellydimmerg4-aabbccddeeff-1',
-    'val_tpl': '{%if value_json.params.events.0.id==1%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
+    'val_tpl': '{%if value_json.params.events.0.component=="input:1"%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
     '~': 'shellydimmerg4-aabbccddeeff/',
   })
 # ---
@@ -9477,7 +9477,7 @@
     'qos': 0,
     'stat_t': '~events/rpc',
     'uniq_id': 'shellyplus1pm-aabbccddeeff-0',
-    'val_tpl': '{%if value_json.params.events.0.id==0%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
+    'val_tpl': '{%if value_json.params.events.0.component=="input:0"%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
     '~': 'shellyplus1pm-aabbccddeeff/',
   })
 # ---
@@ -10759,7 +10759,7 @@
     'qos': 0,
     'stat_t': '~events/rpc',
     'uniq_id': 'shellyplus1pm-aabbccddeeff-0',
-    'val_tpl': '{%if value_json.params.events.0.id==0%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
+    'val_tpl': '{%if value_json.params.events.0.component=="input:0"%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
     '~': 'shellyplus1pm-aabbccddeeff/',
   })
 # ---
@@ -12062,7 +12062,7 @@
     'qos': 0,
     'stat_t': '~events/rpc',
     'uniq_id': 'shellyplusrgbwpm-aabbccddeeff-0',
-    'val_tpl': '{%if value_json.params.events.0.id==0%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
+    'val_tpl': '{%if value_json.params.events.0.component=="input:0"%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
     '~': 'shellyplusrgbwpm-aabbccddeeff/',
   })
 # ---
@@ -12112,7 +12112,7 @@
     'qos': 0,
     'stat_t': '~events/rpc',
     'uniq_id': 'shellyplusrgbwpm-aabbccddeeff-1',
-    'val_tpl': '{%if value_json.params.events.0.id==1%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
+    'val_tpl': '{%if value_json.params.events.0.component=="input:1"%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
     '~': 'shellyplusrgbwpm-aabbccddeeff/',
   })
 # ---
@@ -12162,7 +12162,7 @@
     'qos': 0,
     'stat_t': '~events/rpc',
     'uniq_id': 'shellyplusrgbwpm-aabbccddeeff-2',
-    'val_tpl': '{%if value_json.params.events.0.id==2%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
+    'val_tpl': '{%if value_json.params.events.0.component=="input:2"%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
     '~': 'shellyplusrgbwpm-aabbccddeeff/',
   })
 # ---
@@ -12212,7 +12212,7 @@
     'qos': 0,
     'stat_t': '~events/rpc',
     'uniq_id': 'shellyplusrgbwpm-aabbccddeeff-3',
-    'val_tpl': '{%if value_json.params.events.0.id==3%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
+    'val_tpl': '{%if value_json.params.events.0.component=="input:3"%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
     '~': 'shellyplusrgbwpm-aabbccddeeff/',
   })
 # ---
@@ -21640,7 +21640,7 @@
     'qos': 0,
     'stat_t': '~events/rpc',
     'uniq_id': 'shellypro4pm-aabbccddeeff-2',
-    'val_tpl': '{%if value_json.params.events.0.id==2%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
+    'val_tpl': '{%if value_json.params.events.0.component=="input:2"%}{{{"event_type":value_json.params.events.0.event}|to_json}}{%endif%}',
     '~': 'shellypro4pm-aabbccddeeff/',
   })
 # ---
