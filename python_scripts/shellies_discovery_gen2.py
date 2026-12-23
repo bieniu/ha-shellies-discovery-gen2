@@ -158,6 +158,7 @@ KEY_BRIGHTNESS_SCALE = "bri_scl"
 KEY_BRIGHTNESS_STATE_TOPIC = "bri_stat_t"
 KEY_BRIGHTNESS_TEMPLATE = "bri_tpl"
 KEY_BRIGHTNESS_VALUE_TEMPLATE = "bri_val_tpl"
+KEY_CHILD_DEVICE = "cdev"
 KEY_COLOR_MODE_STATE_TOPIC = "clrm_stat_t"
 KEY_COLOR_MODE_VALUE_TEMPLATE = "clrm_val_tpl"
 KEY_COLOR_TEMP_COMMAND_TOPIC = "clr_temp_cmd_t"
@@ -5076,12 +5077,12 @@ def get_blu_climate(thermostat_id: str, description) -> tuple:
 
 
 def get_subdevice_info(subdevice_id, subdevice_name):
-    """Create device_info for a subdevice."""
+    """Create device info for a native MQTT child device."""
     device_info_subdevice = device_info.copy()
-    device_info_subdevice[KEY_VIA_DEVICE] = mac
-    device_info_subdevice[KEY_IDENTIFIERS] = [f"{mac}-{subdevice_id}".lower()]
-    device_info_subdevice[KEY_NAME] = subdevice_name
-    del device_info_subdevice[KEY_CONNECTIONS]
+    device_info_subdevice[KEY_CHILD_DEVICE] = {
+        KEY_IDENTIFIERS: [f"{mac}-{subdevice_id}".lower()],
+        KEY_NAME: subdevice_name,
+    }
     return device_info_subdevice
 
 

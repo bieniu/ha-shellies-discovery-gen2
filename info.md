@@ -7,6 +7,8 @@ This script adds MQTT discovery support for Shelly Gen2, Gen3 and Gen4 devices i
 
 ## Prerequisites
 
+Home Assistant 2026.11.0 or later is required.
+
 This script needs Home Assistant `python_script` component so, if you never used it, I strongly suggest you to follow the [official instruction](https://www.home-assistant.io/integrations/python_script#writing-your-first-script) and check that `python_script` is properly configured and it's working.
 
 For the device to work with the script, it must have MQTT configured and options **Enable "MQTT Control"**, **RPC status notifications over MQTT** and **Generic status update over MQTT** enabled.
@@ -23,6 +25,21 @@ You need to manually add the `shellies_announce_gen2`, `shellies_discovery_gen2`
 
 > [!IMPORTANT]
 > You cannot manually run the **Shellies Discovery** automation. You can only manually run the **Shellies Announce** automation to begin the device configuration process.
+
+## Upgrading existing channel devices
+
+Home Assistant now groups supported relay channels and meter phases as MQTT child devices. Each child inherits the physical Shelly device's area until you assign it another area.
+
+After updating the script, existing channel devices are converted in two steps:
+
+1. Run **Shellies Announce** while the affected devices are online and wait for discovery to republish all entities for each affected channel.
+2. Open **Settings → Devices & services → MQTT** and reload the MQTT integration. A full Home Assistant restart also works, but is unnecessary.
+
+The reload is required. Home Assistant does not convert a device that is still in use as a regular device, so until the reload it cancels the discovery updates of the channel entities, keeps them on their current devices and logs a warning for each of them. These warnings are expected after the first step.
+
+Home Assistant reuses the existing channel identifier and keeps its device registry ID, so automations targeting that device keep working.
+
+If the warnings return after the reload, check that every affected device was online during **Shellies Announce**, run it again and reload the MQTT integration once more. See the [MQTT child device migration guidance](https://www.home-assistant.io/integrations/mqtt/#child-devices).
 
 ## Supported devices
 

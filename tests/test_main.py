@@ -201,6 +201,30 @@ def test_device(snapshot: SnapshotAssertion, device_fixture: str) -> None:
         assert json.loads(payload) == snapshot(name=f"{call}-payload")
 
 
+@pytest.mark.parametrize("platform", ["light", "fan"])
+def test_relay_child_device(platform: str) -> None:
+    """Test child device discovery for a relay configured as a light or fan."""
+    data = json.loads((FIXTURES_PATH / "shelly_pro_4pm_inputs_switch.json").read_text())
+    data["device_config"]["sys"]["ui_data"] = {"consumption_types": [platform]}
+    hass = Mock()
+
+    run_script(logger=Mock(), data=data, hass=hass)
+
+    payloads = {
+        call.args[2]["topic"]: json.loads(call.args[2]["payload"])
+        for call in hass.services.call.call_args_list
+        if call.args[2].get("payload")
+    }
+    device_id = data["id"]
+    parent = payloads[f"homeassistant/button/{device_id}-restart/config"]["dev"]
+    relay = payloads[f"homeassistant/{platform}/{device_id}-0/config"]
+    assert relay["uniq_id"] == f"{device_id}-0"
+    assert relay["dev"] == {
+        **parent,
+        "cdev": {"ids": ["aa:bb:cc:dd:ee:ff-0"], "name": "Relay 0"},
+    }
+
+
 @pytest.mark.parametrize(
     ("sys_device_name", "expected_device_name"),
     [
