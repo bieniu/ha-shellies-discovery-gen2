@@ -7805,6 +7805,98 @@
 # name: test_device[shelly_pill][9-topic]
   'homeassistant/sensor/shellypill-aabbccddeeff-script-1-mem_used/config'
 # ---
+# name: test_device[shelly_pill_components][0-payload]
+  dict({
+    'avty': list([
+      dict({
+        'pl_avail': 'true',
+        'pl_not_avail': 'false',
+        't': '~online',
+      }),
+      dict({
+        't': '~status/rpc',
+        'val_tpl': '{%if value_json.mqtt.connected%}online{%else%}offline{%endif%}',
+      }),
+    ]),
+    'dev': dict({
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
+      'ids': list([
+        'aa:bb:cc:dd:ee:ff',
+      ]),
+      'name': 'Shelly Pill AABBCCDDEEFF',
+    }),
+    'dev_cla': 'temperature',
+    'en': 'true',
+    'name': 'Temperature 200',
+    'o': dict({
+      'name': 'Shellies Discovery Gen2',
+      'sw': '0.0.0',
+      'url': 'https://github.com/bieniu/ha-shellies-discovery-gen2',
+    }),
+    'qos': 0,
+    'stat_cla': 'measurement',
+    'stat_t': '~status/temperature:200',
+    'sug_dsp_prc': 1,
+    'uniq_id': 'shellypill-aabbccddeeff-200-temperature',
+    'unit_of_meas': '°C',
+    'val_tpl': '{{value_json.tC}}',
+    '~': 'shellypill-aabbccddeeff/',
+  })
+# ---
+# name: test_device[shelly_pill_components][0-topic]
+  'homeassistant/sensor/shellypill-aabbccddeeff-200-temperature/config'
+# ---
+# name: test_device[shelly_pill_components][1-payload]
+  dict({
+    'avty': list([
+      dict({
+        'pl_avail': 'true',
+        'pl_not_avail': 'false',
+        't': '~online',
+      }),
+      dict({
+        't': '~status/rpc',
+        'val_tpl': '{%if value_json.mqtt.connected%}online{%else%}offline{%endif%}',
+      }),
+    ]),
+    'dev': dict({
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
+      'ids': list([
+        'aa:bb:cc:dd:ee:ff',
+      ]),
+      'name': 'Shelly Pill AABBCCDDEEFF',
+    }),
+    'dev_cla': 'temperature',
+    'en': 'true',
+    'name': 'Outdoor',
+    'o': dict({
+      'name': 'Shellies Discovery Gen2',
+      'sw': '0.0.0',
+      'url': 'https://github.com/bieniu/ha-shellies-discovery-gen2',
+    }),
+    'qos': 0,
+    'stat_cla': 'measurement',
+    'stat_t': '~status/temperature:201',
+    'sug_dsp_prc': 1,
+    'uniq_id': 'shellypill-aabbccddeeff-201-temperature',
+    'unit_of_meas': '°C',
+    'val_tpl': '{{value_json.tC}}',
+    '~': 'shellypill-aabbccddeeff/',
+  })
+# ---
+# name: test_device[shelly_pill_components][1-topic]
+  'homeassistant/sensor/shellypill-aabbccddeeff-201-temperature/config'
+# ---
 # name: test_device[shelly_plug_m_gen3][0-payload]
   dict({
     'id': 1,
