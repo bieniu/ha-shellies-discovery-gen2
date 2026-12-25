@@ -102,7 +102,7 @@ If the warnings return after the reload, check that every affected device was on
 - Shelly i4 Gen3
 - Shelly Multicolor Bulb Gen3
 - Shelly Outdoor Plug S Gen3
-- Shelly Pill
+- Shelly Pill (DS18B20 temperature sensors)
 - Shelly Plug M Gen3
 - Shelly Plug PM Gen3
 - Shelly Plug S Gen3

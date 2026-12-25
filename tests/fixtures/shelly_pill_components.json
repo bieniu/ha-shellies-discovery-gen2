@@ -1,0 +1,182 @@
+{
+    "id": "shellypill-aabbccddeeff",
+    "device_config": {
+        "components": [
+            {
+                "key": "ble",
+                "config": {
+                    "rpc": {
+                        "enable": false
+                    }
+                }
+            },
+            {
+                "key": "bthome",
+                "config": {}
+            },
+            {
+                "key": "cloud",
+                "config": {
+                    "enable": false,
+                    "server": "iot.shelly.cloud:6012/jrpc"
+                }
+            },
+            {
+                "key": "mqtt",
+                "config": {
+                    "enable": true,
+                    "server": "mqtt.local:1883",
+                    "client_id": "shellypill-aabbccddeeff",
+                    "user": "mqtt-user",
+                    "ssl_ca": null,
+                    "topic_prefix": "shellypill-aabbccddeeff",
+                    "rpc_ntf": true,
+                    "status_ntf": true,
+                    "use_client_cert": false,
+                    "enable_rpc": true,
+                    "enable_control": true
+                }
+            },
+            {
+                "key": "pill",
+                "config": {
+                    "mode": "onewire",
+                    "pin0_mode": "reserved",
+                    "pin1_mode": "none",
+                    "pin2_mode": "none"
+                },
+                "attrs": {
+                    "modes": [
+                        "onewire",
+                        "dht22",
+                        "analog_in",
+                        "ssr",
+                        "digital_io",
+                        "js_uart",
+                        "mb_client"
+                    ]
+                }
+            },
+            {
+                "key": "script:1",
+                "config": {
+                    "id": 1,
+                    "name": "shellies_discovery_gen2_script_20260621",
+                    "enable": true
+                },
+                "attrs": {
+                    "type": "general"
+                }
+            },
+            {
+                "key": "sys",
+                "config": {
+                    "device": {
+                        "name": null,
+                        "mac": "AABBCCDDEEFF",
+                        "fw_id": "20261222-111730/2.2.2-gf206e06",
+                        "discoverable": true,
+                        "eco_mode": false,
+                        "tls_check_cert_validity_time": true,
+                        "enhanced_security": false
+                    },
+                    "location": {
+                        "tz": "Europe/London",
+                        "lat": 12.3456,
+                        "lon": 65.4321
+                    },
+                    "debug": {
+                        "level": 2,
+                        "file_level": null,
+                        "mqtt": {
+                            "enable": false
+                        },
+                        "websocket": {
+                            "enable": false
+                        },
+                        "udp": {
+                            "addr": null
+                        }
+                    },
+                    "ui_data": {
+                        "device_revision": "1-15"
+                    },
+                    "rpc_udp": {
+                        "dst_addr": null,
+                        "listen_port": null
+                    },
+                    "sntp": {
+                        "server": "time.cloudflare.com"
+                    },
+                    "cfg_rev": 18
+                }
+            },
+            {
+                "key": "temperature:200",
+                "config": {
+                    "id": 200,
+                    "name": null,
+                    "report_thr_C": 0.1,
+                    "offset_C": 0.0
+                }
+            },
+            {
+                "key": "temperature:201",
+                "config": {
+                    "id": 201,
+                    "name": "Outdoor",
+                    "report_thr_C": 0.1,
+                    "offset_C": 0.0
+                }
+            },
+            {
+                "key": "wifi",
+                "config": {
+                    "ap": {
+                        "ssid": "ShellyPill-AABBCCDDEEFF",
+                        "is_open": true,
+                        "enable": false,
+                        "range_extender": {
+                            "enable": false
+                        }
+                    },
+                    "sta": {
+                        "ssid": "WiFi-Network",
+                        "is_open": false,
+                        "enable": true,
+                        "ipv4mode": "dhcp",
+                        "ip": null,
+                        "netmask": null,
+                        "gw": null,
+                        "nameserver": null
+                    },
+                    "sta1": {
+                        "ssid": null,
+                        "is_open": true,
+                        "enable": false,
+                        "ipv4mode": "dhcp",
+                        "ip": null,
+                        "netmask": null,
+                        "gw": null,
+                        "nameserver": null
+                    },
+                    "roam": {
+                        "rssi_thr": -80,
+                        "interval": 60
+                    }
+                }
+            },
+            {
+                "key": "ws",
+                "config": {
+                    "enable": false,
+                    "server": null,
+                    "ssl_ca": "ca.pem"
+                }
+            }
+        ],
+        "cfg_rev": 18,
+        "offset": 0,
+        "total": 11
+    }
+}
