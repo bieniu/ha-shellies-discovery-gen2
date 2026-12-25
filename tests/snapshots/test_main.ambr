@@ -7183,6 +7183,628 @@
 # name: test_device[shelly_multicolor_bulb_gen3][9-topic]
   'homeassistant/sensor/shellycolorblbg3-aabbccddeeff-last_restart/config'
 # ---
+# name: test_device[shelly_pill][0-payload]
+  dict({
+    'avty': list([
+      dict({
+        'pl_avail': 'true',
+        'pl_not_avail': 'false',
+        't': '~online',
+      }),
+      dict({
+        't': '~status/rpc',
+        'val_tpl': '{%if value_json.mqtt.connected%}online{%else%}offline{%endif%}',
+      }),
+    ]),
+    'cmd_t': '~rpc',
+    'dev': dict({
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
+      'cu': 'http://shellypill-aabbccddeeff.local/',
+      'hw': 'gen3',
+      'ids': list([
+        'aa:bb:cc:dd:ee:ff',
+      ]),
+      'mdl': 'Shelly Pill',
+      'mdl_id': 'S3SN-0U53X',
+      'mf': 'Shelly',
+      'name': 'Shelly Pill AABBCCDDEEFF',
+      'sw': '20261222-111730/2.2.2-gf206e06',
+    }),
+    'dev_cla': 'restart',
+    'en': 'true',
+    'ent_cat': 'config',
+    'name': 'Restart',
+    'o': dict({
+      'name': 'Shellies Discovery Gen2',
+      'sw': '0.0.0',
+      'url': 'https://github.com/bieniu/ha-shellies-discovery-gen2',
+    }),
+    'pl_prs': '{"id":1,"src":"home-assistant","method":"Shelly.Reboot"}',
+    'qos': 0,
+    'uniq_id': 'shellypill-aabbccddeeff-restart',
+    '~': 'shellypill-aabbccddeeff/',
+  })
+# ---
+# name: test_device[shelly_pill][0-topic]
+  'homeassistant/button/shellypill-aabbccddeeff-restart/config'
+# ---
+# name: test_device[shelly_pill][1-payload]
+  dict({
+    'avty': list([
+      dict({
+        'pl_avail': 'true',
+        'pl_not_avail': 'false',
+        't': '~online',
+      }),
+      dict({
+        't': '~status/rpc',
+        'val_tpl': '{%if value_json.mqtt.connected%}online{%else%}offline{%endif%}',
+      }),
+    ]),
+    'cmd_t': '~rpc',
+    'dev': dict({
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
+      'cu': 'http://shellypill-aabbccddeeff.local/',
+      'hw': 'gen3',
+      'ids': list([
+        'aa:bb:cc:dd:ee:ff',
+      ]),
+      'mdl': 'Shelly Pill',
+      'mdl_id': 'S3SN-0U53X',
+      'mf': 'Shelly',
+      'name': 'Shelly Pill AABBCCDDEEFF',
+      'sw': '20261222-111730/2.2.2-gf206e06',
+    }),
+    'dev_cla': 'firmware',
+    'en': 'true',
+    'ent_cat': 'config',
+    'ent_pic': 'https://brands.home-assistant.io/_/shelly/icon.png',
+    'l_ver_t': '~status/rpc',
+    'l_ver_tpl': '{%if value_json.sys.available_updates.stable is defined%}{{value_json.sys.available_updates.stable.version}}{%else%}{{value_json.sys.installed_version}}{%endif%}',
+    'name': 'Firmware',
+    'o': dict({
+      'name': 'Shellies Discovery Gen2',
+      'sw': '0.0.0',
+      'url': 'https://github.com/bieniu/ha-shellies-discovery-gen2',
+    }),
+    'pl_inst': '{"id":1,"src":"home-assistant","method":"Shelly.Update","params":{"stage":"stable"}}',
+    'qos': 0,
+    'rel_u': 'https://shelly-api-docs.shelly.cloud/gen2/changelog',
+    'stat_t': '~status/rpc',
+    'tit': 'Shelly Pill AABBCCDDEEFF Firmware',
+    'uniq_id': 'shellypill-aabbccddeeff-firmware',
+    'val_tpl': '{{value_json.sys.installed_version}}',
+    '~': 'shellypill-aabbccddeeff/',
+  })
+# ---
+# name: test_device[shelly_pill][1-topic]
+  'homeassistant/update/shellypill-aabbccddeeff-firmware/config'
+# ---
+# name: test_device[shelly_pill][10-payload]
+  dict({
+    'avty': list([
+      dict({
+        'pl_avail': 'true',
+        'pl_not_avail': 'false',
+        't': '~online',
+      }),
+      dict({
+        't': '~status/rpc',
+        'val_tpl': '{%if value_json.mqtt.connected%}online{%else%}offline{%endif%}',
+      }),
+    ]),
+    'dev': dict({
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
+      'cu': 'http://shellypill-aabbccddeeff.local/',
+      'hw': 'gen3',
+      'ids': list([
+        'aa:bb:cc:dd:ee:ff',
+      ]),
+      'mdl': 'Shelly Pill',
+      'mdl_id': 'S3SN-0U53X',
+      'mf': 'Shelly',
+      'name': 'Shelly Pill AABBCCDDEEFF',
+      'sw': '20261222-111730/2.2.2-gf206e06',
+    }),
+    'en': 'false',
+    'ent_cat': 'diagnostic',
+    'icon': 'mdi:memory',
+    'name': 'shellies_discovery_gen2_script_20260621 memory peak',
+    'o': dict({
+      'name': 'Shellies Discovery Gen2',
+      'sw': '0.0.0',
+      'url': 'https://github.com/bieniu/ha-shellies-discovery-gen2',
+    }),
+    'qos': 0,
+    'stat_cla': 'measurement',
+    'stat_t': '~status/script:1',
+    'uniq_id': 'shellypill-aabbccddeeff-script-1-mem_peak',
+    'unit_of_meas': 'B',
+    'val_tpl': '{{value_json.mem_peak}}',
+    '~': 'shellypill-aabbccddeeff/',
+  })
+# ---
+# name: test_device[shelly_pill][10-topic]
+  'homeassistant/sensor/shellypill-aabbccddeeff-script-1-mem_peak/config'
+# ---
+# name: test_device[shelly_pill][11-payload]
+  dict({
+    'avty': list([
+      dict({
+        'pl_avail': 'true',
+        'pl_not_avail': 'false',
+        't': '~online',
+      }),
+      dict({
+        't': '~status/rpc',
+        'val_tpl': '{%if value_json.mqtt.connected%}online{%else%}offline{%endif%}',
+      }),
+    ]),
+    'dev': dict({
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
+      'cu': 'http://shellypill-aabbccddeeff.local/',
+      'hw': 'gen3',
+      'ids': list([
+        'aa:bb:cc:dd:ee:ff',
+      ]),
+      'mdl': 'Shelly Pill',
+      'mdl_id': 'S3SN-0U53X',
+      'mf': 'Shelly',
+      'name': 'Shelly Pill AABBCCDDEEFF',
+      'sw': '20261222-111730/2.2.2-gf206e06',
+    }),
+    'en': 'false',
+    'ent_cat': 'diagnostic',
+    'icon': 'mdi:memory',
+    'name': 'shellies_discovery_gen2_script_20260621 memory free',
+    'o': dict({
+      'name': 'Shellies Discovery Gen2',
+      'sw': '0.0.0',
+      'url': 'https://github.com/bieniu/ha-shellies-discovery-gen2',
+    }),
+    'qos': 0,
+    'stat_cla': 'measurement',
+    'stat_t': '~status/script:1',
+    'uniq_id': 'shellypill-aabbccddeeff-script-1-mem_free',
+    'unit_of_meas': 'B',
+    'val_tpl': '{{value_json.mem_free}}',
+    '~': 'shellypill-aabbccddeeff/',
+  })
+# ---
+# name: test_device[shelly_pill][11-topic]
+  'homeassistant/sensor/shellypill-aabbccddeeff-script-1-mem_free/config'
+# ---
+# name: test_device[shelly_pill][2-payload]
+  dict({
+    'avty': list([
+      dict({
+        'pl_avail': 'true',
+        'pl_not_avail': 'false',
+        't': '~online',
+      }),
+      dict({
+        't': '~status/rpc',
+        'val_tpl': '{%if value_json.mqtt.connected%}online{%else%}offline{%endif%}',
+      }),
+    ]),
+    'cmd_t': '~rpc',
+    'dev': dict({
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
+      'cu': 'http://shellypill-aabbccddeeff.local/',
+      'hw': 'gen3',
+      'ids': list([
+        'aa:bb:cc:dd:ee:ff',
+      ]),
+      'mdl': 'Shelly Pill',
+      'mdl_id': 'S3SN-0U53X',
+      'mf': 'Shelly',
+      'name': 'Shelly Pill AABBCCDDEEFF',
+      'sw': '20261222-111730/2.2.2-gf206e06',
+    }),
+    'dev_cla': 'firmware',
+    'en': 'false',
+    'ent_cat': 'config',
+    'ent_pic': 'https://brands.home-assistant.io/_/shelly/icon.png',
+    'l_ver_t': '~status/rpc',
+    'l_ver_tpl': '{%if value_json.sys.available_updates.beta is defined%}{{value_json.sys.available_updates.beta.version}}{%else%}{{value_json.sys.installed_version}}{%endif%}',
+    'name': 'Firmware beta',
+    'o': dict({
+      'name': 'Shellies Discovery Gen2',
+      'sw': '0.0.0',
+      'url': 'https://github.com/bieniu/ha-shellies-discovery-gen2',
+    }),
+    'pl_inst': '{"id":1,"src":"home-assistant","method":"Shelly.Update","params":{"stage":"beta"}}',
+    'qos': 0,
+    'rel_u': 'https://shelly-api-docs.shelly.cloud/gen2/changelog',
+    'stat_t': '~status/rpc',
+    'tit': 'Shelly Pill AABBCCDDEEFF Firmware',
+    'uniq_id': 'shellypill-aabbccddeeff-firmware_beta',
+    'val_tpl': '{{value_json.sys.installed_version}}',
+    '~': 'shellypill-aabbccddeeff/',
+  })
+# ---
+# name: test_device[shelly_pill][2-topic]
+  'homeassistant/update/shellypill-aabbccddeeff-firmware_beta/config'
+# ---
+# name: test_device[shelly_pill][3-payload]
+  dict({
+    'avty': list([
+      dict({
+        'pl_avail': 'true',
+        'pl_not_avail': 'false',
+        't': '~online',
+      }),
+      dict({
+        't': '~status/rpc',
+        'val_tpl': '{%if value_json.mqtt.connected%}online{%else%}offline{%endif%}',
+      }),
+    ]),
+    'dev': dict({
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
+      'cu': 'http://shellypill-aabbccddeeff.local/',
+      'hw': 'gen3',
+      'ids': list([
+        'aa:bb:cc:dd:ee:ff',
+      ]),
+      'mdl': 'Shelly Pill',
+      'mdl_id': 'S3SN-0U53X',
+      'mf': 'Shelly',
+      'name': 'Shelly Pill AABBCCDDEEFF',
+      'sw': '20261222-111730/2.2.2-gf206e06',
+    }),
+    'dev_cla': 'timestamp',
+    'en': 'true',
+    'ent_cat': 'diagnostic',
+    'name': 'Last restart',
+    'o': dict({
+      'name': 'Shellies Discovery Gen2',
+      'sw': '0.0.0',
+      'url': 'https://github.com/bieniu/ha-shellies-discovery-gen2',
+    }),
+    'qos': 0,
+    'stat_t': '~status/rpc',
+    'uniq_id': 'shellypill-aabbccddeeff-last_restart',
+    'val_tpl': '{{(as_timestamp(now())-value_json.sys.uptime)|timestamp_local}}',
+    '~': 'shellypill-aabbccddeeff/',
+  })
+# ---
+# name: test_device[shelly_pill][3-topic]
+  'homeassistant/sensor/shellypill-aabbccddeeff-last_restart/config'
+# ---
+# name: test_device[shelly_pill][4-payload]
+  dict({
+    'avty': list([
+      dict({
+        'pl_avail': 'true',
+        'pl_not_avail': 'false',
+        't': '~online',
+      }),
+      dict({
+        't': '~status/rpc',
+        'val_tpl': '{%if value_json.mqtt.connected%}online{%else%}offline{%endif%}',
+      }),
+    ]),
+    'dev': dict({
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
+      'cu': 'http://shellypill-aabbccddeeff.local/',
+      'hw': 'gen3',
+      'ids': list([
+        'aa:bb:cc:dd:ee:ff',
+      ]),
+      'mdl': 'Shelly Pill',
+      'mdl_id': 'S3SN-0U53X',
+      'mf': 'Shelly',
+      'name': 'Shelly Pill AABBCCDDEEFF',
+      'sw': '20261222-111730/2.2.2-gf206e06',
+    }),
+    'en': 'false',
+    'ent_cat': 'diagnostic',
+    'icon': 'mdi:wifi-settings',
+    'name': 'SSID',
+    'o': dict({
+      'name': 'Shellies Discovery Gen2',
+      'sw': '0.0.0',
+      'url': 'https://github.com/bieniu/ha-shellies-discovery-gen2',
+    }),
+    'qos': 0,
+    'stat_t': '~status/rpc',
+    'uniq_id': 'shellypill-aabbccddeeff-ssid',
+    'val_tpl': '{{value_json.wifi.ssid}}',
+    '~': 'shellypill-aabbccddeeff/',
+  })
+# ---
+# name: test_device[shelly_pill][4-topic]
+  'homeassistant/sensor/shellypill-aabbccddeeff-ssid/config'
+# ---
+# name: test_device[shelly_pill][5-payload]
+  dict({
+    'avty': list([
+      dict({
+        'pl_avail': 'true',
+        'pl_not_avail': 'false',
+        't': '~online',
+      }),
+      dict({
+        't': '~status/rpc',
+        'val_tpl': '{%if value_json.mqtt.connected%}online{%else%}offline{%endif%}',
+      }),
+    ]),
+    'dev': dict({
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
+      'cu': 'http://shellypill-aabbccddeeff.local/',
+      'hw': 'gen3',
+      'ids': list([
+        'aa:bb:cc:dd:ee:ff',
+      ]),
+      'mdl': 'Shelly Pill',
+      'mdl_id': 'S3SN-0U53X',
+      'mf': 'Shelly',
+      'name': 'Shelly Pill AABBCCDDEEFF',
+      'sw': '20261222-111730/2.2.2-gf206e06',
+    }),
+    'en': 'false',
+    'ent_cat': 'diagnostic',
+    'icon': 'mdi:ip-outline',
+    'name': 'WiFi IP',
+    'o': dict({
+      'name': 'Shellies Discovery Gen2',
+      'sw': '0.0.0',
+      'url': 'https://github.com/bieniu/ha-shellies-discovery-gen2',
+    }),
+    'qos': 0,
+    'stat_t': '~status/rpc',
+    'uniq_id': 'shellypill-aabbccddeeff-wifi_ip',
+    'val_tpl': '{{value_json.wifi.sta_ip}}',
+    '~': 'shellypill-aabbccddeeff/',
+  })
+# ---
+# name: test_device[shelly_pill][5-topic]
+  'homeassistant/sensor/shellypill-aabbccddeeff-wifi_ip/config'
+# ---
+# name: test_device[shelly_pill][6-payload]
+  dict({
+    'avty': list([
+      dict({
+        'pl_avail': 'true',
+        'pl_not_avail': 'false',
+        't': '~online',
+      }),
+      dict({
+        't': '~status/rpc',
+        'val_tpl': '{%if value_json.mqtt.connected%}online{%else%}offline{%endif%}',
+      }),
+    ]),
+    'dev': dict({
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
+      'cu': 'http://shellypill-aabbccddeeff.local/',
+      'hw': 'gen3',
+      'ids': list([
+        'aa:bb:cc:dd:ee:ff',
+      ]),
+      'mdl': 'Shelly Pill',
+      'mdl_id': 'S3SN-0U53X',
+      'mf': 'Shelly',
+      'name': 'Shelly Pill AABBCCDDEEFF',
+      'sw': '20261222-111730/2.2.2-gf206e06',
+    }),
+    'dev_cla': 'signal_strength',
+    'en': 'true',
+    'ent_cat': 'diagnostic',
+    'name': 'Signal strength',
+    'o': dict({
+      'name': 'Shellies Discovery Gen2',
+      'sw': '0.0.0',
+      'url': 'https://github.com/bieniu/ha-shellies-discovery-gen2',
+    }),
+    'qos': 0,
+    'stat_cla': 'measurement',
+    'stat_t': '~status/rpc',
+    'uniq_id': 'shellypill-aabbccddeeff-wifi_signal',
+    'unit_of_meas': 'dBm',
+    'val_tpl': '{%if value_json.wifi.rssi is defined%}{{value_json.wifi.rssi}}{%endif%}',
+    '~': 'shellypill-aabbccddeeff/',
+  })
+# ---
+# name: test_device[shelly_pill][6-topic]
+  'homeassistant/sensor/shellypill-aabbccddeeff-wifi_signal/config'
+# ---
+# name: test_device[shelly_pill][7-payload]
+  dict({
+    'avty': list([
+      dict({
+        'pl_avail': 'true',
+        'pl_not_avail': 'false',
+        't': '~online',
+      }),
+      dict({
+        't': '~status/rpc',
+        'val_tpl': '{%if value_json.mqtt.connected%}online{%else%}offline{%endif%}',
+      }),
+    ]),
+    'dev': dict({
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
+      'cu': 'http://shellypill-aabbccddeeff.local/',
+      'hw': 'gen3',
+      'ids': list([
+        'aa:bb:cc:dd:ee:ff',
+      ]),
+      'mdl': 'Shelly Pill',
+      'mdl_id': 'S3SN-0U53X',
+      'mf': 'Shelly',
+      'name': 'Shelly Pill AABBCCDDEEFF',
+      'sw': '20261222-111730/2.2.2-gf206e06',
+    }),
+    'dev_cla': 'connectivity',
+    'en': 'false',
+    'ent_cat': 'diagnostic',
+    'name': 'Cloud',
+    'o': dict({
+      'name': 'Shellies Discovery Gen2',
+      'sw': '0.0.0',
+      'url': 'https://github.com/bieniu/ha-shellies-discovery-gen2',
+    }),
+    'qos': 0,
+    'stat_t': '~status/rpc',
+    'uniq_id': 'shellypill-aabbccddeeff-cloud',
+    'val_tpl': '{%if value_json.cloud.connected%}ON{%else%}OFF{%endif%}',
+    '~': 'shellypill-aabbccddeeff/',
+  })
+# ---
+# name: test_device[shelly_pill][7-topic]
+  'homeassistant/binary_sensor/shellypill-aabbccddeeff-cloud/config'
+# ---
+# name: test_device[shelly_pill][8-payload]
+  dict({
+    'avty': list([
+      dict({
+        'pl_avail': 'true',
+        'pl_not_avail': 'false',
+        't': '~online',
+      }),
+      dict({
+        't': '~status/rpc',
+        'val_tpl': '{%if value_json.mqtt.connected%}online{%else%}offline{%endif%}',
+      }),
+    ]),
+    'dev': dict({
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
+      'cu': 'http://shellypill-aabbccddeeff.local/',
+      'hw': 'gen3',
+      'ids': list([
+        'aa:bb:cc:dd:ee:ff',
+      ]),
+      'mdl': 'Shelly Pill',
+      'mdl_id': 'S3SN-0U53X',
+      'mf': 'Shelly',
+      'name': 'Shelly Pill AABBCCDDEEFF',
+      'sw': '20261222-111730/2.2.2-gf206e06',
+    }),
+    'dev_cla': 'running',
+    'en': 'false',
+    'ent_cat': 'diagnostic',
+    'name': 'shellies_discovery_gen2_script_20260621',
+    'o': dict({
+      'name': 'Shellies Discovery Gen2',
+      'sw': '0.0.0',
+      'url': 'https://github.com/bieniu/ha-shellies-discovery-gen2',
+    }),
+    'qos': 0,
+    'stat_t': '~status/script:1',
+    'uniq_id': 'shellypill-aabbccddeeff-script-1-running',
+    'val_tpl': '{%if value_json.running%}ON{%else%}OFF{%endif%}',
+    '~': 'shellypill-aabbccddeeff/',
+  })
+# ---
+# name: test_device[shelly_pill][8-topic]
+  'homeassistant/binary_sensor/shellypill-aabbccddeeff-script-1-running/config'
+# ---
+# name: test_device[shelly_pill][9-payload]
+  dict({
+    'avty': list([
+      dict({
+        'pl_avail': 'true',
+        'pl_not_avail': 'false',
+        't': '~online',
+      }),
+      dict({
+        't': '~status/rpc',
+        'val_tpl': '{%if value_json.mqtt.connected%}online{%else%}offline{%endif%}',
+      }),
+    ]),
+    'dev': dict({
+      'cns': list([
+        list([
+          'mac',
+          'aa:bb:cc:dd:ee:ff',
+        ]),
+      ]),
+      'cu': 'http://shellypill-aabbccddeeff.local/',
+      'hw': 'gen3',
+      'ids': list([
+        'aa:bb:cc:dd:ee:ff',
+      ]),
+      'mdl': 'Shelly Pill',
+      'mdl_id': 'S3SN-0U53X',
+      'mf': 'Shelly',
+      'name': 'Shelly Pill AABBCCDDEEFF',
+      'sw': '20261222-111730/2.2.2-gf206e06',
+    }),
+    'en': 'false',
+    'ent_cat': 'diagnostic',
+    'icon': 'mdi:memory',
+    'name': 'shellies_discovery_gen2_script_20260621 memory used',
+    'o': dict({
+      'name': 'Shellies Discovery Gen2',
+      'sw': '0.0.0',
+      'url': 'https://github.com/bieniu/ha-shellies-discovery-gen2',
+    }),
+    'qos': 0,
+    'stat_cla': 'measurement',
+    'stat_t': '~status/script:1',
+    'uniq_id': 'shellypill-aabbccddeeff-script-1-mem_used',
+    'unit_of_meas': 'B',
+    'val_tpl': '{{value_json.mem_used}}',
+    '~': 'shellypill-aabbccddeeff/',
+  })
+# ---
+# name: test_device[shelly_pill][9-topic]
+  'homeassistant/sensor/shellypill-aabbccddeeff-script-1-mem_used/config'
+# ---
 # name: test_device[shelly_plug_m_gen3][0-payload]
   dict({
     'id': 1,

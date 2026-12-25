@@ -177,6 +177,7 @@ def test_mqtt_prefix_with_space() -> None:
         "shelly_pro_4pm_inputs_switch",
         "frankever_irrigation_controller_fk_06x",
         "frankever_irrigation_controller_fk_06x_components",
+        "shelly_pill",
     ],
 )
 def test_device(snapshot: SnapshotAssertion, device_fixture: str) -> None:
