@@ -1975,6 +1975,9 @@ DESCRIPTION_EXTERNAL_SENSOR_VOLTMETER = {
     KEY_UNIT: UNIT_VOLT,
     KEY_VALUE_TEMPLATE: TPL_VOLTAGE,
 }
+# The Pill lists its peripheral sensors (id 200 and up) only in GetComponents
+PILL_SENSORS = {SENSOR_TEMPERATURE: DESCRIPTION_EXTERNAL_SENSOR_TEMPERATURE}
+PILL_SENSOR_MIN_ID = 200
 DESCRIPTION_SENSOR_TOPAC_TOTAL_CURRENT = {
     KEY_DEVICE_CLASS: DEVICE_CLASS_CURRENT,
     KEY_ENABLED_BY_DEFAULT: True,
@@ -5425,6 +5428,7 @@ def get_sensor(
     thermostat_id=None,
     bt_id=None,
     script_id=None,
+    component_config=None,
 ):
     """Create configuration for Shelly sensor entity."""
     if emeter_id is not None and emeter_phase is not None:
@@ -5556,9 +5560,12 @@ def get_sensor(
         sensor_name = description[KEY_NAME].format(emeter_id=emeter_id)
     elif sensor_id is not None:
         unique_id = f"{device_id}-{sensor_id}-{sensor}".lower()
-        sensor_name = device_config[f"{sensor}:{sensor_id}"][ATTR_NAME] or description[
-            KEY_NAME
-        ].format(sensor=sensor_id).replace("'", "_")
+        if component_config is None:
+            component_config = device_config[f"{sensor}:{sensor_id}"]
+        sensor_name = (
+            component_config.get(ATTR_NAME)
+            or description[KEY_NAME].format(sensor=sensor_id)
+        ).replace("'", "_")
     elif bt_id is not None:
         unique_id = f"{device_id}-{bt_id}-{sensor}".lower()
         sensor_name = description[KEY_NAME]
@@ -6235,6 +6242,32 @@ def get_virtual_components(components):
     return config
 
 
+def get_pill_sensor_description(component_key):
+    """Return the description of a Pill peripheral sensor or None."""
+    sensor, _, sensor_id = component_key.partition(":")
+    if not sensor_id.isdigit() or int(sensor_id) < PILL_SENSOR_MIN_ID:
+        return None
+
+    return PILL_SENSORS.get(sensor)
+
+
+def get_pill_sensors(components):
+    """Create configuration for The Pill peripheral sensors."""
+    config = {}
+
+    for component_key, component in components.items():
+        if not (description := get_pill_sensor_description(component_key)):
+            continue
+
+        sensor, sensor_id = component_key.split(":", 1)
+        topic, payload = get_sensor(
+            sensor, description, sensor_id=sensor_id, component_config=component
+        )
+        config[topic] = payload
+
+    return config
+
+
 def get_update(update, description):
     """Create configuration for Shelly update entity."""
     topic = encode_config_topic(f"{disc_prefix}/update/{device_id}-{update}/config")
@@ -6870,7 +6903,14 @@ if "components" in device_config:
             has_virtual_components = True
             break
 
-    if has_virtual_components:
+    has_pill_sensors = False
+    if gateway_model == MODEL_PILL:
+        for component_key in components:
+            if get_pill_sensor_description(component_key):
+                has_pill_sensors = True
+                break
+
+    if has_virtual_components or has_pill_sensors:
         sys_config = components["sys"]["device"]
         mac = format_mac(mac_from_device_id).lower()
         device_name = (
@@ -6884,6 +6924,11 @@ if "components" in device_config:
         }
 
         config_data.update(get_virtual_components(components))
+        if has_pill_sensors:
+            # The BTHome and BLU TRV loops overwrite these globals
+            device_id = original_device_id
+            model = gateway_model
+            config_data.update(get_pill_sensors(components))
 
 else:
     if (

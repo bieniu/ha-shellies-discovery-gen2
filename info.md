@@ -166,6 +166,12 @@ Shellies Discovery supports the following virtual Shelly components:
 - `number` with mode `slider`
 - `text` with mode `label`
 
+## Shelly Pill sensors
+
+Shellies Discovery supports the following sensors connected to Shelly Pill:
+
+- DS18B20 temperature sensor
+
 ## How to debug
 
 To debug the script add this to your `logger` configuration:

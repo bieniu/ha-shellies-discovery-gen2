@@ -178,6 +178,7 @@ def test_mqtt_prefix_with_space() -> None:
         "frankever_irrigation_controller_fk_06x",
         "frankever_irrigation_controller_fk_06x_components",
         "shelly_pill",
+        "shelly_pill_components",
     ],
 )
 def test_device(snapshot: SnapshotAssertion, device_fixture: str) -> None:
@@ -305,3 +306,50 @@ def test_components_response_device_name_with_bthome_device() -> None:
         payload["dev"]["name"] == "Shelly Plug US Gen4 AABBCCDDEEFF"
         for payload in gateway_payloads
     )
+
+
+def test_pill_sensors_with_bthome_devices() -> None:
+    """Test that paired BTHome devices don't change the Pill sensor identifiers."""
+    data = json.loads((FIXTURES_PATH / "shelly_pill_components.json").read_text())
+    components = data["device_config"]["components"]
+    probe = next(comp for comp in components if comp["key"] == "temperature:201")
+    probe["config"]["name"] = "Dan's probe"
+    components.extend(
+        [
+            {
+                "key": "bthomedevice:200",
+                "config": {
+                    "id": 200,
+                    "addr": "11:22:33:44:55:66",
+                    "name": None,
+                    "meta": {"ui": {}},
+                },
+                "attrs": {"model_id": 22},
+            },
+            {
+                "key": "bthomedevice:201",
+                "config": {
+                    "id": 201,
+                    "addr": "22:33:44:55:66:77",
+                    "name": None,
+                    "meta": {"ui": {"local_name": "unsupported"}},
+                },
+                "attrs": {},
+            },
+        ]
+    )
+    hass = Mock()
+
+    run_script(logger=Mock(), data=data, hass=hass)
+
+    payloads = {
+        call.args[2]["topic"]: json.loads(call.args[2]["payload"])
+        for call in hass.services.call.call_args_list
+        if call.args[2].get("payload")
+    }
+    device_id = data["id"]
+    for sensor_id, name in ((200, "Temperature 200"), (201, "Dan_s probe")):
+        unique_id = f"{device_id}-{sensor_id}-temperature"
+        sensor = payloads[f"homeassistant/sensor/{unique_id}/config"]
+        assert sensor["uniq_id"] == unique_id
+        assert sensor["name"] == name
