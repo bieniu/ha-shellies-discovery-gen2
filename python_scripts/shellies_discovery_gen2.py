@@ -5428,6 +5428,7 @@ def get_sensor(
     thermostat_id=None,
     bt_id=None,
     script_id=None,
+    component_config=None,
 ):
     """Create configuration for Shelly sensor entity."""
     if emeter_id is not None and emeter_phase is not None:
@@ -5559,9 +5560,12 @@ def get_sensor(
         sensor_name = description[KEY_NAME].format(emeter_id=emeter_id)
     elif sensor_id is not None:
         unique_id = f"{device_id}-{sensor_id}-{sensor}".lower()
-        sensor_name = device_config[f"{sensor}:{sensor_id}"][ATTR_NAME] or description[
-            KEY_NAME
-        ].format(sensor=sensor_id).replace("'", "_")
+        if component_config is None:
+            component_config = device_config[f"{sensor}:{sensor_id}"]
+        sensor_name = (
+            component_config.get(ATTR_NAME)
+            or description[KEY_NAME].format(sensor=sensor_id)
+        ).replace("'", "_")
     elif bt_id is not None:
         unique_id = f"{device_id}-{bt_id}-{sensor}".lower()
         sensor_name = description[KEY_NAME]
@@ -6256,36 +6260,9 @@ def get_pill_sensors(components):
             continue
 
         sensor, sensor_id = component_key.split(":", 1)
-        topic = encode_config_topic(
-            f"{disc_prefix}/sensor/{device_id}-{sensor_id}-{sensor}/config"
+        topic, payload = get_sensor(
+            sensor, description, sensor_id=sensor_id, component_config=component
         )
-        payload = {
-            KEY_NAME: (
-                component.get(ATTR_NAME)
-                or description[KEY_NAME].format(sensor=sensor_id)
-            ).replace("'", "_"),
-            KEY_ENABLED_BY_DEFAULT: str(description[KEY_ENABLED_BY_DEFAULT]).lower(),
-            KEY_UNIQUE_ID: f"{device_id}-{sensor_id}-{sensor}".lower(),
-            KEY_QOS: qos,
-            KEY_DEVICE: device_info,
-            KEY_ORIGIN: origin_info,
-            KEY_DEFAULT_TOPIC: default_topic,
-            KEY_STATE_TOPIC: description[KEY_STATE_TOPIC].format(id=sensor_id),
-            KEY_VALUE_TEMPLATE: description[KEY_VALUE_TEMPLATE],
-        }
-
-        if availability:
-            payload[KEY_AVAILABILITY] = availability
-
-        for key in (
-            KEY_UNIT,
-            KEY_DEVICE_CLASS,
-            KEY_STATE_CLASS,
-            KEY_SUGGESTED_DISPLAY_PRECISION,
-        ):
-            if description.get(key):
-                payload[key] = description[key]
-
         config[topic] = payload
 
     return config
@@ -6948,6 +6925,9 @@ if "components" in device_config:
 
         config_data.update(get_virtual_components(components))
         if has_pill_sensors:
+            # The BTHome and BLU TRV loops overwrite these globals
+            device_id = original_device_id
+            model = gateway_model
             config_data.update(get_pill_sensors(components))
 
 else:
