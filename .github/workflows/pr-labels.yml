@@ -1,30 +1,25 @@
 name: PR Labels
 
-permissions:
-  contents: read
-
 on:
-  pull_request_target:
+  pull_request:
     types:
       - opened
+      - reopened
       - labeled
       - unlabeled
       - synchronize
-  workflow_call:
+
+# The action reads the labels from the event payload, so it needs no token.
+permissions: {}
 
 jobs:
   pr_labels:
-    name: Verify label
+    name: Verify
     runs-on: ubuntu-latest
-    permissions:
-      pull-requests: read
     steps:
       - name: Verify PR has a valid label
-        uses: jesusvasquez333/verify-pr-label-action@657d111bbbe13e22bbd55870f1813c699bde1401  # v1.4.0
+        uses: ludeeus/action-require-labels@be19cd7f04c6fad46a85336f9e9cebdf961807bb  # 2.0.0
         with:
-          pull-request-number: "${{ github.event.pull_request.number }}"
-          github-token: "${{ secrets.GITHUB_TOKEN }}"
-          valid-labels: >-
+          labels: >-
             breaking-change, bugfix, documentation, enhancement, tests,
             refactor, performance, new-feature, maintenance, ci, dependencies
-          disable-reviews: true
